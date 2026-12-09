@@ -21,7 +21,7 @@
     "express-validator": "^7.3.2",
     "fetch-blob": "^4.0.0",
     "fs": "^0.0.2",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "node-fetch": "^3.3.2",
     "nodemon": "^3.1.14",
     "npm-package-nodejs-utils-lda": "^1.0.99",
